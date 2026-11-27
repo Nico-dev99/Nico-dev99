@@ -14,7 +14,7 @@ I am looking for junior roles in:
 
 ### Links
 
-- [LinkedIn](https://www.linkedin.com/in/nicolas-freitas-b2b557287/)
+- [LinkedIn](https://www.linkedin.com/in/nicolas-freitas-ti)
 - Email: nicolas.fribeiro99@gmail.com
 
 ### Projects
@@ -43,7 +43,7 @@ Busco vagas júnior em:
 
 ### Links
 
-- [LinkedIn](https://www.linkedin.com/in/nicolas-freitas-b2b557287/)
+- [LinkedIn](https://www.linkedin.com/in/nicolas-freitas-ti)
 - E-mail: nicolas.fribeiro99@gmail.com
 
 ### Projetos
